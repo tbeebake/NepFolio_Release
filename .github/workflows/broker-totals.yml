@@ -1,0 +1,28 @@
+# Keeps the broker totals up to date. Belongs in tbeebake/NepFolio_Release as .github/workflows/broker-totals.yml.
+# The data and a copy of broker_totals.py live on that repository's broker-data branch, which holds one commit only.
+name: Broker totals
+on:
+  schedule:
+    - cron: "30 13 * * 0-5" # 7:15 PM in Nepal
+    - cron: "0 3 * * 1-6"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: broker-totals
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: broker-data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -I broker_totals.py .
+      - run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit --amend -q -m "Broker totals"
+          git push --force origin HEAD:broker-data
