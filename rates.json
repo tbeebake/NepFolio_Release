@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-26",
+  "tax": [
+    { "from": "2000-01-01", "short": 0.075, "long": 0.05, "note": "Before the 2083/84 budget" },
+    { "from": "2026-07-17", "short": 0.10, "long": 0.075, "note": "Budget of 2083/84" },
+    { "from": "2026-09-22", "short": 0.05, "long": 0.0375, "note": "Nepal Gazette, 22 September 2026" }
+  ],
+  "commission": [
+    { "upTo": 50000, "rate": 0.0036 }, { "upTo": 500000, "rate": 0.0033 }, { "upTo": 2000000, "rate": 0.0031 }, { "upTo": 10000000, "rate": 0.0027 }, { "rate": 0.0024 }
+  ],
+  "sebon": 0.00015, "dpCharge": 25, "leastCommission": 10, "dividendTax": 0.05
+}
