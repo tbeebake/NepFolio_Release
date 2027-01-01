@@ -1,7 +1,9 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2027-01-01",
   "tax": [
     { "from": "2000-01-01", "short": 0.05, "long": 0.05, "note": "One rate, however long the shares were held" },
+    { "from": "2018-07-17", "short": 0.075, "long": 0.075, "note": "Budget of 2075/76" },
+    { "from": "2019-07-17", "short": 0.05, "long": 0.05, "note": "Budget of 2076/77" },
     { "from": "2021-07-16", "short": 0.075, "long": 0.05, "note": "Budget of 2078/79" },
     { "from": "2026-07-17", "short": 0.10, "long": 0.075, "note": "Budget of 2083/84" },
     { "from": "2026-09-22", "short": 0.05, "long": 0.0375, "note": "Nepal Gazette, 22 September 2026" }
@@ -11,7 +13,18 @@
   ],
   "sebon": 0.00015, "dpCharge": 25, "leastCommission": 10, "dividendTax": 0.05,
   "earlier": [
+    { "until": "2016-07-24", "slabs": [ { "upTo": 50000, "rate": 0.01 }, { "upTo": 500000, "rate": 0.009 }, { "upTo": 1000000, "rate": 0.008 }, { "rate": 0.007 } ] },
     { "until": "2020-12-27", "slabs": [ { "upTo": 50000, "rate": 0.0060 }, { "upTo": 500000, "rate": 0.0055 }, { "upTo": 2000000, "rate": 0.0050 }, { "upTo": 10000000, "rate": 0.0045 }, { "rate": 0.0040 } ] },
     { "until": "2024-05-14", "slabs": [ { "upTo": 50000, "rate": 0.0040 }, { "upTo": 500000, "rate": 0.0037 }, { "upTo": 2000000, "rate": 0.0034 }, { "upTo": 10000000, "rate": 0.0030 }, { "rate": 0.0027 } ] }
-  ]
+  ],
+  "funds": {
+    "commission": [ { "upTo": 500000, "rate": 0.0015 }, { "upTo": 5000000, "rate": 0.0012 }, { "rate": 0.0010 } ],
+    "earlier": [ { "until": "2020-12-27", "slabs": [ { "upTo": 500000, "rate": 0.0030 }, { "upTo": 5000000, "rate": 0.0025 }, { "rate": 0.0020 } ] } ],
+    "sebon": 0.0001
+  },
+  "bonds": {
+    "commission": [ { "upTo": 500000, "rate": 0.0010 }, { "upTo": 5000000, "rate": 0.0005 }, { "rate": 0.0002 } ],
+    "earlier": [ { "until": "2020-12-27", "slabs": [ { "upTo": 500000, "rate": 0.0030 }, { "upTo": 5000000, "rate": 0.0025 }, { "rate": 0.0020 } ] } ],
+    "sebon": 0.0001
+  }
 }
